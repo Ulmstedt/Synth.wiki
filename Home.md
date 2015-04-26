@@ -6,5 +6,9 @@ Here's some useful resources, things worth adding etc.
 
 [Another resource for loading data in to block ram](http://users.etech.haw-hamburg.de/users/reichardt/Reprogramming%20of%20block%20RAM%20Memory.pdf)
 
+[MIDI over USB](http://www.usb.org/developers/docs/devclass_docs/midi10.pdf)
+
+[About MIDI](http://www.midi.org/aboutmidi/tutorials.php)
+
 ## Things worth adding
 Timer(s) that automatically sets a flag when timer reaches zero.
