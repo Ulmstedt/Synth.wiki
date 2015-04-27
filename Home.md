@@ -10,5 +10,7 @@ Here's some useful resources, things worth adding etc.
 
 [About MIDI](http://www.midi.org/aboutmidi/tutorials.php)
 
+[Updated PmodI2S Reference Manual](https://reference.digilentinc.com/pmod:pmod:i2s:ref_manual)
+
 ## Things worth adding
 Timer(s) that automatically sets a flag when timer reaches zero.
